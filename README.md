@@ -1,3 +1,5 @@
+> This is a fork of [usnistgov/oscal-content](https://github.com/usnistgov/oscal-content), with personal notes on GRC use in [`CUSTOMIZATION-NOTES.md`](CUSTOMIZATION-NOTES.md).
+
 [![Gitter](https://img.shields.io/gitter/room/usnistgov-OSCAL/Lobby)](https://gitter.im/usnistgov-OSCAL/Lobby) ![Process Content](https://github.com/usnistgov/oscal-content/workflows/Process%20Content/badge.svg?branch=main)
 
 # OSCAL Examples
